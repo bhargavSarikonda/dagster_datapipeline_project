@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+dagster_env/
+venv/
+.env
+
+# Dagster
+.dagster/
+dagster.yaml
+history/
+
+# VS Code
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# Mac/Linux
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+.tmp*
